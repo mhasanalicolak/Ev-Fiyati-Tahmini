@@ -1,7 +1,7 @@
 # Ev Fiyatı Tahmini
 
 **Veri Bilimi ve Uygulamalı Makine Öğrenmesi**: Proje 18
-**Öğrenci:** Muhammet Hasan Ali Çolak — 363425016
+**Öğrenci:** Muhammet Hasan Ali Çolak
 
 Konutun yapısal özellikleri, oda sayısı, kat durumu ve konum verilerinden satış fiyatını tahmin eden makine öğrenmesi projesi ve API.
 
